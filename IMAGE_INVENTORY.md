@@ -70,3 +70,21 @@ $15CB183E08FA059E211FD850ABA8D6F4C8381C982BDCEDCEEAC9AE0C73AC6F650` |
 
 - Em 27/11/2026, o Lip Gloss SOS Beijo, o Kit Vaquinha corporal e o Body Splash Vaquinha foram temporariamente retirados do catálogo publicado. As imagens e registros históricos foram preservados para possível retorno.
 
+
+## Imagens recebidas em 02/12/2026 — novos produtos cadastrados
+
+As fotos originais foram copiadas para `assets/instagram/` sem substituir arquivos existentes e associadas aos novos produtos no catálogo. A foto da linha Soul é usada para o duo de shampoo e condicionador vendido junto por R$ 24,00.
+
+| Arquivo | Dimensões | Identificação visual | SHA-256 |
+|---|---:|---|---|
+| `mascara-capilar-mix-silicone-bell.jpg` | 1199×1312 | Máscara capilar turbo Mix de Silicone, Bell, 250 g | `35631672C8AFB021CB26033451F48D0941E1AD4EFCD30F400F5E00C869DB489A` |
+| `shampoo-condicionador-mix-silicone-soul.jpg` | 1086×1448 | Shampoo e condicionador Mix de Silicone Turbo, Soul, 280 ml cada | `86B53B9FD206C2614A43404EB545E6F7F2D08A4D7A81556F86351815D1D5B4B2` |
+| `bellamuu-leite-com-morango-200ml.jpg` | 1086×1448 | Hidratante BellaMuu Leite com Morango, 200 ml | `921B3713B6834C48C168315D55B17077E3E8E808F5C3C3C390306240EE8FCF3C` |
+| `body-splash-la-bomber.jpg` | 1086×1448 | Cap Life La Bomber Body Splash, 150 ml | `73BFD41C1B8657DB188A4A8455FBF97A8D74F99007243995954B00EB955E11E4` |
+| `oleo-corporal-secret-woman.jpg` | 1086×1448 | Swiss Beauty Secret Woman, óleo corporal de rosa mosqueta, 120 ml | `0BF78577FCC99AFD441B774AF3C0454E19D793A260E6FD77D23B353AFD516E08` |
+| `body-splash-seduction-woman.jpg` | 1086×1448 | Phállebeauty Body Splash Seduction Woman, 220 ml | `D31D84822283803DDE6B6C4E2045C78202A7EBCA3CE73A64860FCFD34E18953F` |
+| `body-splash-yarah.jpg` | 1086×1448 | Cap Life Yarah Body Splash, 150 ml | `26E0741C1E5B524A913F5FC892EB70AC61E3B56999A98FD1CD1A3A55BC8A7681` |
+| `body-splash-good-lady.jpg` | 1086×1448 | Cap Life Good Lady Body Splash, 130 ml | `FC851DBDC2C2A95FCB9F99340F7C51B00D53573FA717DC2B3DC1601129AB20F2` |
+| `body-splash-puro-leite-doce-de-leite.jpg` | 1086×1448 | Cap Life Puro Leite / Doce de Leite Body Splash, 150 ml | `D53CF3F95BA3AEF1A55CB48C2CF7B2F98453B4014202053D1EDB06EBE098FEB1` |
+| `magic-care-sos-scrub-maos-pes-cuticulas.jpg` | 1086×1448 | Magic Care SOS Scrub para mãos, pés e cutículas, 150 g | `D6B82D73BE9927C9D8BBDCD2C3808854E2C4282CCF5D5AAFFC289A497CE25B38` |
+| `esfoliante-corporal-libertad.jpg` | 1086×1448 | Cap Life Libertad esfoliante corporal, 300 g | `DFBA530E435A549D92AE86D4EC981C9C5BD943C4DE17AE5BA338827534B431D4` |

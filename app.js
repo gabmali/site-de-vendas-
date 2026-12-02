@@ -30,6 +30,17 @@ const products = [
 
   // Item da versão anterior mantido como produto adicional, com valor confirmado.
   { id: "agua-micelar-max-love", name: "Água Micelar – Max Love", detail: "Unidade · 290 ml · Rosa Mosqueta, Antioxidante ou Carvão Ativado", category: "skincare", priceCents: 1000, image: "c03005882eb6e830.jpg", stock: "check" },
+  { id: "mascara-capilar-mix-silicone", name: "Máscara Capilar Mix de Silicone Turbo", detail: "Bell Cosméticos · 250 g", category: "haircare", priceCents: 1200, image: "mascara-capilar-mix-silicone-bell.jpg", imageFit: "contain", stock: "check" },
+  { id: "duo-shampoo-condicionador-mix-silicone", name: "Duo Shampoo + Condicionador Mix de Silicone Turbo", detail: "Soul Cosméticos · 280 ml cada · 2 produtos", category: "haircare", priceCents: 2400, image: "shampoo-condicionador-mix-silicone-soul.jpg", imageFit: "contain", stock: "check" },
+  { id: "hidratante-leite-morango-vaquinha", name: "Hidratante Leite com Morango – Vaquinha", detail: "BellaMuu · 200 ml", category: "skincare", priceCents: 1200, image: "bellamuu-leite-com-morango-200ml.jpg", imageFit: "contain", stock: "check" },
+  { id: "body-splash-la-bomber", name: "Body Splash La Bomber", detail: "Cap Life · 150 ml", category: "fragrance", priceCents: 1300, image: "body-splash-la-bomber.jpg", imageFit: "contain", stock: "check" },
+  { id: "oleo-corporal-secret-woman", name: "Óleo Corporal Secret Woman", detail: "Swiss Beauty · óleo corporal com rosa mosqueta · 120 ml", category: "skincare", priceCents: 2000, image: "oleo-corporal-secret-woman.jpg", imageFit: "contain", stock: "check" },
+  { id: "body-splash-seduction-woman", name: "Body Splash Seduction Woman", detail: "Phállebeauty · 220 ml", category: "fragrance", priceCents: 2500, image: "body-splash-seduction-woman.jpg", imageFit: "contain", stock: "check" },
+  { id: "body-splash-yarah", name: "Body Splash Yarah", detail: "Cap Life · 150 ml", category: "fragrance", priceCents: 1200, image: "body-splash-yarah.jpg", imageFit: "contain", stock: "check" },
+  { id: "body-splash-good-lady", name: "Body Splash Good Lady", detail: "Cap Life · 130 ml", category: "fragrance", priceCents: 1200, image: "body-splash-good-lady.jpg", imageFit: "contain", stock: "check" },
+  { id: "body-splash-doce-de-leite", name: "Body Splash Doce de Leite", detail: "Cap Life · Puro Leite · 150 ml", category: "fragrance", priceCents: 1200, image: "body-splash-puro-leite-doce-de-leite.jpg", imageFit: "contain", stock: "check" },
+  { id: "scrub-magic-care-sos", name: "Scrub para Mãos, Pés e Cutículas", detail: "Magic Care SOS · 150 g", category: "skincare", priceCents: 1500, image: "magic-care-sos-scrub-maos-pes-cuticulas.jpg", imageFit: "contain", stock: "check" },
+  { id: "esfoliante-corporal-libertad", name: "Esfoliante Corporal Libertad", detail: "Cap Life · 300 g", category: "skincare", priceCents: 1300, image: "esfoliante-corporal-libertad.jpg", imageFit: "contain", stock: "check" },
 ];
 
 // Textos comerciais curtos, baseados no nome e nas características já cadastradas.
@@ -61,6 +72,17 @@ const productDescriptions = {
   "strawberry-champagne": "A loção perfumada Strawberries & Champagne é um convite para tornar seu cuidado corporal mais especial. Embalagem de 236 ml.",
   "kit-doce-de-leite-vaquinha": "Trio Nelô Doce de Leite com sabonete, esfoliante e hidratante corporal, reunidos para um momento de cuidado com o corpo.",
   "agua-micelar-max-love": "Água Micelar Max Love em três versões: Rosa Mosqueta, Antioxidante ou Carvão Ativado. Cada frasco tem 290 ml; escolha a opção desejada na hora do pedido. Valor de R$ 10,00 por unidade.",
+  "mascara-capilar-mix-silicone": "Máscara capilar Mix de Silicone Turbo Bell em embalagem de 250 g, para incluir na sua rotina de cuidados com os cabelos.",
+  "duo-shampoo-condicionador-mix-silicone": "Duo Mix de Silicone Turbo da Soul com shampoo e condicionador de 280 ml cada: dois passos para compor sua rotina de cuidados capilares.",
+  "hidratante-leite-morango-vaquinha": "Hidratante BellaMuu Leite com Morango, em embalagem de 200 ml, para deixar o cuidado diário ainda mais gostoso.",
+  "body-splash-la-bomber": "Body Splash La Bomber da Cap Life, uma fragrância leve para acompanhar sua rotina. Frasco de 150 ml.",
+  "oleo-corporal-secret-woman": "Óleo corporal Secret Woman com rosa mosqueta, em frasco de 120 ml, para incluir no seu momento de cuidado com o corpo.",
+  "body-splash-seduction-woman": "Body Splash Seduction Woman da Phállebeauty, em frasco de 220 ml, para acompanhar você com sua fragrância favorita.",
+  "body-splash-yarah": "Body Splash Yarah da Cap Life, em frasco de 150 ml, para deixar sua rotina perfumada.",
+  "body-splash-good-lady": "Body Splash Good Lady da Cap Life, em frasco de 130 ml, uma opção prática para seu dia a dia.",
+  "body-splash-doce-de-leite": "Body Splash Doce de Leite Puro Leite da Cap Life, em frasco de 150 ml, para um toque perfumado na sua rotina.",
+  "scrub-magic-care-sos": "Scrub Magic Care SOS para mãos, pés e cutículas, em embalagem de 150 g, para complementar seu ritual de cuidado.",
+  "esfoliante-corporal-libertad": "Esfoliante corporal Libertad da Cap Life, em pote de 300 g, para incluir na sua rotina de cuidado corporal.",
 };
 
 const phone = "5511952733132";
@@ -71,6 +93,7 @@ const categoryNames = {
   skincare: "Skincare e cuidados com a pele",
   fragrance: "Perfumes e fragrâncias",
   accessories: "Acessórios",
+  haircare: "Cuidados capilares",
   kits: "Kits",
 };
 
