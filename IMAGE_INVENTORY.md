@@ -1,4 +1,4 @@
-# Inventário de imagens — Clarysse Makes
+﻿# Inventário de imagens — Clarysse Makes
 
 Referência criada em 24/11/2026 antes das alterações do catálogo.
 
@@ -96,10 +96,10 @@ As fotos originais foram copiadas para `assets/instagram/` sem substituir arquiv
 | `paleta-choco-cream-ludurana.jpg` | 1199×1312 | Paleta de sombras Choco Cream, Ludurana, 10 cores | `AAF4786B048DBF439CAC798A5663BE513BA6BE8C7EBF3F4AA35951DF6F1BC124` |
 | `blush-blushed-matte-alleva.jpg` | 1199×1312 | Blush compacto Blushed Matte, Alleva Beauty | `268B504E1DD75D8D5C3B4B8047AE9F18BDC0309415E7644F36D92C3ED5E251D4` |
 | `lenco-demaquilante-alleva-rosa-mosqueta.jpg` | 1199×1312 | Lenço umedecido demaquilante Rosa Mosqueta, Alleva | `D32483FC5E8C051E36B933E9D0E06D63639F081324CA3993EE50594B7A4942C8` |
-| `gota-magica-magic-care-poran.jpg` | 1199×1312 | Gota Mágica Magic Care, Porán, 20 ml (sem preço; não cadastrado) | `EBCB6CCC8A4631AF7816D600D30D486EDDFF9B7DB6F76EA788F6CD1D8E2E7D10` |
+| `gota-magica-magic-care-poran.jpg` | 1199×1312 | Gota Mágica Magic Care, Porán, 20 ml | `EBCB6CCC8A4631AF7816D600D30D486EDDFF9B7DB6F76EA788F6CD1D8E2E7D10` |
 | `blindagem-dapop.jpg` | 1199×1312 | Blindagem Poderosa Dapop, 15 ml | `35ED9BAFBBB19EDEB80B9126373977F90907E19F13BAC22DB7B3F95EA885B1BB` |
 | `gloss-hot-sauce-max-love-medio.jpg` | 1199×1312 | Hot Sauce Gloss Médio, Max Love, 5 ml | `A6234062D3D3258D6C08668A3180BB1957BD20F38153EBB8375EA3B8D0712976` |
-| `mascara-cilios-melu-noite-de-samba.jpg` | 1199×1312 | Máscara para cílios Made In! Noite de Samba, Melu (sem preço; não cadastrado) | `01BB14E5FF01FD3D27FEF15CECF07E7952CA237E0C07C1BEF4850E2B5F2BE586` |
+| `mascara-cilios-melu-noite-de-samba.jpg` | 1199×1312 | Máscara para cílios Made In! Noite de Samba, Melu | `01BB14E5FF01FD3D27FEF15CECF07E7952CA237E0C07C1BEF4850E2B5F2BE586` |
 | `corretivo-lumi-glass-alleva.jpg` | 1086×1448 | Corretivo Satin Lumi Glass, Alleva Beauty, 4,5 ml | `3166D62FE5B4548CB545579127188E480F3CBAE84DACA96EF7BAF0EA5539BB22` |
 | `lip-balm-delicious-morango-alleva.jpg` | 1312×1199 | Lip Balm Delicious Morango, Alleva Beauty, 10 g | `AB2B19B41EB44666DBF2A76FDCC3A7CF92DA826DC66AA705C684E4AE50254461` |
 | `lip-balm-delicious-doce-de-leite-alleva.jpg` | 1312×1199 | Lip Balm Delicious Doce de Leite, Alleva Beauty, 10 g | `3AF306DE9725D49084F1612920C51A1034B45C92AC6E5CBBD800CC6DA6745498` |

@@ -34,7 +34,7 @@ const products = [
   { id: "duo-shampoo-condicionador-mix-silicone", name: "Duo Shampoo + Condicionador Mix de Silicone Turbo", detail: "Soul Cosméticos · 280 ml cada · 2 produtos", category: "haircare", priceCents: 2400, image: "shampoo-condicionador-mix-silicone-soul.jpg", imageFit: "contain", stock: "check" },
   { id: "hidratante-leite-morango-vaquinha", name: "Hidratante Leite com Morango – Vaquinha", detail: "BellaMuu · 200 ml", category: "skincare", priceCents: 1200, image: "bellamuu-leite-com-morango-200ml.jpg", imageFit: "contain", stock: "check" },
   { id: "body-splash-la-bomber", name: "Body Splash La Bomber", detail: "Cap Life · 150 ml", category: "fragrance", priceCents: 1300, image: "body-splash-la-bomber.jpg", imageFit: "contain", stock: "check" },
-  { id: "oleo-corporal-secret-woman", name: "Óleo Corporal Secret Woman", detail: "Swiss Beauty · óleo corporal com rosa mosqueta · 120 ml", category: "skincare", priceCents: 2000, image: "oleo-corporal-secret-woman.jpg", imageFit: "contain", stock: "check" },
+  { id: "oleo-corporal-secret-woman", name: "Óleo Corporal Secret Woman", detail: "Swiss Beauty · óleo corporal com rosa mosqueta · 120 ml", category: "skincare", priceCents: 3000, image: "oleo-corporal-secret-woman.jpg", imageFit: "contain", stock: "check" },
   { id: "body-splash-seduction-woman", name: "Body Splash Seduction Woman", detail: "Phállebeauty · 220 ml", category: "fragrance", priceCents: 2500, image: "body-splash-seduction-woman.jpg", imageFit: "contain", stock: "check" },
   { id: "body-splash-yarah", name: "Body Splash Yarah", detail: "Cap Life · 150 ml", category: "fragrance", priceCents: 1200, image: "body-splash-yarah.jpg", imageFit: "contain", stock: "check" },
   { id: "body-splash-good-lady", name: "Body Splash Good Lady", detail: "Cap Life · 130 ml", category: "fragrance", priceCents: 1200, image: "body-splash-good-lady.jpg", imageFit: "contain", stock: "check" },
@@ -54,6 +54,8 @@ const products = [
   { id: "lenco-demaquilante-alleva", name: "Lenço Demaquilante Rosa Mosqueta", detail: "Alleva · lenços umedecidos", category: "skincare", priceCents: 1000, image: "lenco-demaquilante-alleva-rosa-mosqueta.jpg", imageFit: "contain", stock: "check" },
   { id: "blush-blushed-matte-alleva", name: "Blush Compacto Blushed Matte", detail: "Alleva Beauty · acabamento matte", category: "makeup", priceCents: 1200, image: "blush-blushed-matte-alleva.jpg", imageFit: "contain", stock: "check" },
   { id: "paleta-choco-cream", name: "Paleta de Sombras Choco Cream", detail: "Ludurana · 10 cores de alta pigmentação", category: "makeup", priceCents: 1500, image: "paleta-choco-cream-ludurana.jpg", imageFit: "contain", stock: "check" },
+  { id: "rimel-melu-noite-de-samba", name: "Rímel Noite de Samba – Melu", detail: "Melu · Made In! · máscara para cílios", category: "makeup", priceCents: 1500, image: "mascara-cilios-melu-noite-de-samba.jpg", imageFit: "contain", stock: "check" },
+  { id: "gota-magica-magic-care", name: "Gota Mágica – Magic Care", detail: "Porán · mãos, pés e cutículas · 20 ml", category: "skincare", priceCents: 1000, image: "gota-magica-magic-care-poran.jpg", imageFit: "contain", stock: "check" },
 ];
 
 // Textos comerciais curtos, baseados no nome e nas características já cadastradas.
@@ -107,6 +109,8 @@ const productDescriptions = {
   "lenco-demaquilante-alleva": "Lenços umedecidos demaquilantes Alleva com Rosa Mosqueta, em embalagem com tampa para manter os lenços sempre prontos para usar.",
   "blush-blushed-matte-alleva": "Blush compacto Blushed Matte da Alleva Beauty, para dar cor às bochechas com acabamento matte.",
   "paleta-choco-cream": "Paleta de sombras Choco Cream da Ludurana, com 10 cores de alta pigmentação em tons de chocolate, rosados e vinho para criar várias makes.",
+  "rimel-melu-noite-de-samba": "Máscara para cílios Made In! Noite de Samba, da Melu, para deixar o olhar marcante e completar sua make do dia a dia ou da noite.",
+  "gota-magica-magic-care": "Gota Mágica Magic Care da Porán, indicada para áreas ásperas como mãos, pés e cutículas. Frasco conta-gotas de 20 ml.",
 };
 
 const phone = "5511952733132";
