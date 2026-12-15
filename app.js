@@ -41,6 +41,19 @@ const products = [
   { id: "body-splash-doce-de-leite", name: "Body Splash Doce de Leite", detail: "Cap Life · Puro Leite · 150 ml", category: "fragrance", priceCents: 1200, image: "body-splash-puro-leite-doce-de-leite.jpg", imageFit: "contain", stock: "check" },
   { id: "scrub-magic-care-sos", name: "Scrub para Mãos, Pés e Cutículas", detail: "Magic Care SOS · 150 g", category: "skincare", priceCents: 1500, image: "magic-care-sos-scrub-maos-pes-cuticulas.jpg", imageFit: "contain", stock: "check" },
   { id: "esfoliante-corporal-libertad", name: "Esfoliante Corporal Libertad", detail: "Cap Life · 300 g", category: "skincare", priceCents: 1300, image: "esfoliante-corporal-libertad.jpg", imageFit: "contain", stock: "check" },
+
+  // Produtos recebidos em dezembro de 2026.
+  { id: "primer-bumi-love-chaveiro", name: "Primer com Chaveiro – Bumi Love", detail: "Pink ou Pixel Perfect · 15 ml · acompanha chaveiro · unidade", category: "makeup", priceCents: 1400, image: "primer-bumi-love-chaveiro.jpg", imageFit: "contain", stock: "check" },
+  { id: "gloss-crystal-reflect-alleva", name: "Gloss Holográfico Crystal Reflect", detail: "Alleva Beauty · Ilusion · 5 ml", category: "makeup", priceCents: 1400, image: "gloss-crystal-reflect-alleva.jpg", imageFit: "contain", stock: "check" },
+  { id: "batom-red-essential-alleva", name: "Batom Líquido Matte Red Essential", detail: "Alleva Beauty · Velvit · 5 g", category: "makeup", priceCents: 1200, image: "batom-red-essential-alleva.jpg", imageFit: "contain", stock: "check" },
+  { id: "lip-balm-morango-alleva", name: "Lip Balm Delicious – Morango", detail: "Alleva Beauty · hidratante labial com cor · 10 g", category: "makeup", priceCents: 1200, image: "lip-balm-delicious-morango-alleva.jpg", imageFit: "contain", stock: "check" },
+  { id: "lip-balm-doce-de-leite-alleva", name: "Lip Balm Delicious – Doce de Leite", detail: "Alleva Beauty · hidratante labial com cor · 10 g", category: "makeup", priceCents: 1200, image: "lip-balm-delicious-doce-de-leite-alleva.jpg", imageFit: "contain", stock: "check" },
+  { id: "blindagem-dapop", name: "Blindagem Poderosa – Dapop", detail: "Diluidor, fixador e primer · 15 ml", category: "makeup", priceCents: 1000, image: "blindagem-dapop.jpg", imageFit: "contain", stock: "check" },
+  { id: "corretivo-lumi-glass-alleva", name: "Corretivo Satin Lumi Glass", detail: "Alleva Beauty · cobertura média · 4,5 ml · unidade", category: "makeup", priceCents: 1500, image: "corretivo-lumi-glass-alleva.jpg", imageFit: "contain", stock: "check" },
+  { id: "gloss-hot-sauce-max-love", name: "Gloss Hot Sauce Médio – Max Love", detail: "Max Love · gloss labial · 5 ml", category: "makeup", priceCents: 1000, image: "gloss-hot-sauce-max-love-medio.jpg", imageFit: "contain", stock: "check" },
+  { id: "lenco-demaquilante-alleva", name: "Lenço Demaquilante Rosa Mosqueta", detail: "Alleva · lenços umedecidos", category: "skincare", priceCents: 1000, image: "lenco-demaquilante-alleva-rosa-mosqueta.jpg", imageFit: "contain", stock: "check" },
+  { id: "blush-blushed-matte-alleva", name: "Blush Compacto Blushed Matte", detail: "Alleva Beauty · acabamento matte", category: "makeup", priceCents: 1200, image: "blush-blushed-matte-alleva.jpg", imageFit: "contain", stock: "check" },
+  { id: "paleta-choco-cream", name: "Paleta de Sombras Choco Cream", detail: "Ludurana · 10 cores de alta pigmentação", category: "makeup", priceCents: 1500, image: "paleta-choco-cream-ludurana.jpg", imageFit: "contain", stock: "check" },
 ];
 
 // Textos comerciais curtos, baseados no nome e nas características já cadastradas.
@@ -83,6 +96,17 @@ const productDescriptions = {
   "body-splash-doce-de-leite": "Body Splash Doce de Leite Puro Leite da Cap Life, em frasco de 150 ml, para um toque perfumado na sua rotina.",
   "scrub-magic-care-sos": "Scrub Magic Care SOS para mãos, pés e cutículas, em embalagem de 150 g, para complementar seu ritual de cuidado.",
   "esfoliante-corporal-libertad": "Esfoliante corporal Libertad da Cap Life, em pote de 300 g, para incluir na sua rotina de cuidado corporal.",
+  "primer-bumi-love-chaveiro": "Primer Bumi Love by Júlia Peixoto, com peptídeos e ácido láctico, em frasco de 15 ml. Escolha entre Pink (com óleo de rosa mosqueta) ou Pixel Perfect, e ganhe um chaveiro colecionável. Valor de R$ 14,00 por unidade.",
+  "gloss-crystal-reflect-alleva": "Gloss labial holográfico Crystal Reflect, cor Ilusion, com brilho 3D e pincel anatômico. Frasco de 5 ml para um acabamento iluminado nos lábios.",
+  "batom-red-essential-alleva": "O vermelho clássico em versão líquida e matte: Red Essential Velvit, com alta pigmentação e aplicador anatômico. Embalagem de 5 g.",
+  "lip-balm-morango-alleva": "Lip Balm Delicious sabor Morango, hidratante labial com cor em bisnaga de 10 g. Prático para levar na bolsa e cuidar dos lábios a qualquer hora.",
+  "lip-balm-doce-de-leite-alleva": "Lip Balm Delicious sabor Doce de Leite, hidratante labial com cor em bisnaga de 10 g. Prático para levar na bolsa e cuidar dos lábios a qualquer hora.",
+  "blindagem-dapop": "Blindagem Poderosa Dapop: diluidor, fixador e primer em um só frasco de 15 ml, para ajudar sua make a durar mais.",
+  "corretivo-lumi-glass-alleva": "Corretivo Satin Lumi Glass com centella asiática, cobertura média, toque acetinado e acabamento natural. Embalagem de 4,5 ml; consulte os tons disponíveis no pedido. Valor de R$ 15,00 por unidade.",
+  "gloss-hot-sauce-max-love": "Hot Sauce Gloss na versão Médio, da Max Love, com D-pantenol, vitamina E, manteiga de karité e ácido hialurônico. Frasco de 5 ml.",
+  "lenco-demaquilante-alleva": "Lenços umedecidos demaquilantes Alleva com Rosa Mosqueta, em embalagem com tampa para manter os lenços sempre prontos para usar.",
+  "blush-blushed-matte-alleva": "Blush compacto Blushed Matte da Alleva Beauty, para dar cor às bochechas com acabamento matte.",
+  "paleta-choco-cream": "Paleta de sombras Choco Cream da Ludurana, com 10 cores de alta pigmentação em tons de chocolate, rosados e vinho para criar várias makes.",
 };
 
 const phone = "5511952733132";
